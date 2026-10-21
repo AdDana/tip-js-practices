@@ -1,7 +1,7 @@
 "use strict";
 
-const totalTasks = 15;
-const completedTasks = 0;
+const totalTasks = 5;
+const completedTasks = 6;
 
 // Проверяем totalTasks.
 if (typeof totalTasks !== "number") {
@@ -20,7 +20,7 @@ else if (typeof completedTasks !== "number") {
   console.log("Ошибка: completedTasks должно быть от 0 до totalTasks");
 }
 // Оба нуля — задач нет.
-else if (totalTasks === 0 && completedипTasks === 0) {
+else if (totalTasks === 0 && completedTasks === 0) {
   console.log("Задач пока нет");
 }
 // Обычный расчёт.

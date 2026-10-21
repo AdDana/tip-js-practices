@@ -234,3 +234,30 @@ export function getPrioritySummary(tasks) {
 
   return summary;
 }
+
+// Проверка 1: успешное изменение id = 4.
+const success = setTaskCompleted(demoTasks, 4, true);
+console.log("ok:", success.ok);
+
+let newTask4;
+for (let i = 0; i < success.tasks.length; i = i + 1) {
+  if (success.tasks[i].id === 4) {
+    newTask4 = success.tasks[i];
+  }
+}
+console.log("в новой записи completed:", newTask4.completed);
+
+let oldTask4;
+for (let i = 0; i < demoTasks.length; i = i + 1) {
+  if (demoTasks[i].id === 4) {
+    oldTask4 = demoTasks[i];
+  }
+}
+console.log("в исходной записи completed:", oldTask4.completed);
+console.log("новый массив !== исходного:", success.tasks !== demoTasks);
+
+// Проверка 2: задача с id = 777 не существует.
+const failure = setTaskCompleted(demoTasks, 777, true);
+console.log("ok:", failure.ok);
+console.log("error:", failure.error);
+console.log("исходный массив не изменился:", demoTasks.length === 4);
