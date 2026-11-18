@@ -51,7 +51,7 @@ function setTaskCompleted(tasks, id, completed) {
   return { ok: true, tasks: newTasks };
 }
 
-// --- Проверка 1: успешное изменение id = 4 ---
+// Проверка 1: успешное изменение id = 4
 const success = setTaskCompleted(demoTasks, 4, true);
 console.log("ok:", success.ok);
 
@@ -72,7 +72,7 @@ for (let i = 0; i < demoTasks.length; i = i + 1) {
 console.log("в исходной записи completed:", oldTask4.completed);
 console.log("новый массив !== исходного:", success.tasks !== demoTasks);
 
-// --- Проверка 2: задача с id = 777 не существует ---
+// Проверка 2: задача с id = 777 не существует
 const failure = setTaskCompleted(demoTasks, 777, true);
 console.log("ok:", failure.ok);
 console.log("error:", failure.error);

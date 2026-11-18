@@ -14,4 +14,4 @@
 
 ```bash
 npm run check:service
-npm start
+npm.cmd start
