@@ -1,0 +1,10 @@
+{
+  "practice": "13",
+  "results": [
+    {
+      "command": "npm run quality",
+      "exitCode": 0,
+      "log": "ready-quality.log"
+    }
+  ]
+}

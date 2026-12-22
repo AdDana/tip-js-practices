@@ -1,0 +1,10 @@
+{
+  "practice": "10",
+  "results": [
+    {
+      "command": "npm run check:read",
+      "exitCode": 0,
+      "log": "baseline-check-read.log"
+    }
+  ]
+}

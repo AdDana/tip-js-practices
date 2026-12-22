@@ -1,0 +1,16 @@
+$ npm run demo:kr4:query
+
+> tip-practice-12@1.0.0 demo:kr4:query
+> node tools/kr4-query.mjs
+
+buildListTasksQuery({ completed: false })
+SQL:
+SELECT 
+  id,
+  title,
+  completed,
+  priority,
+  category_id AS "categoryId" FROM public.tasks WHERE completed = $1 ORDER BY id
+values: [false]
+
+Exit code: 0; signal: none

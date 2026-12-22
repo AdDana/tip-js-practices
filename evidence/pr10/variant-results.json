@@ -1,0 +1,10 @@
+{
+  "practice": "10",
+  "results": [
+    {
+      "command": "npm run demo:variant",
+      "exitCode": 0,
+      "log": "variant-demo-variant.log"
+    }
+  ]
+}

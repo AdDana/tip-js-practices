@@ -1,0 +1,75 @@
+{
+  "mode": "Native Node.js processes + real PostgreSQL, NOT Docker",
+  "commands": {
+    "db:prepare": {
+      "exitCode": 0
+    },
+    "test:db": {
+      "exitCode": 0
+    },
+    "smoke": {
+      "exitCode": 0
+    }
+  },
+  "health": {
+    "status": 200,
+    "headers": {
+      "access-control-allow-headers": "Accept, Content-Type",
+      "access-control-allow-methods": "GET, HEAD, POST, PATCH, DELETE, OPTIONS",
+      "access-control-allow-origin": "*",
+      "access-control-expose-headers": "Location, X-Request-Id",
+      "cache-control": "no-store",
+      "connection": "keep-alive",
+      "content-length": "176",
+      "content-type": "application/json; charset=utf-8",
+      "date": "Mon, 21 Dec 2026 17:42:20 GMT",
+      "keep-alive": "timeout=5",
+      "x-content-type-options": "nosniff",
+      "x-request-id": "f4ccd7f0-19e0-4373-9916-d637b62390e5"
+    },
+    "body": {
+      "data": {
+        "status": "ok",
+        "database": "connected",
+        "uptime": 0.426366475,
+        "memory": {
+          "rss": 56172544,
+          "heapTotal": 19722240,
+          "heapUsed": 13831944,
+          "external": 4220943,
+          "arrayBuffers": 214168
+        }
+      }
+    }
+  },
+  "healthLog": {
+    "requestId": "f4ccd7f0-19e0-4373-9916-d637b62390e5",
+    "method": "GET",
+    "path": "/api/health",
+    "status": 200,
+    "durationMs": 1.8386770000000183,
+    "timestamp": "2026-12-21T17:42:20.346Z",
+    "level": "info",
+    "event": "http_request"
+  },
+  "restartPersistence": {
+    "taskId": 35,
+    "before": 201,
+    "after": 200,
+    "sameRecord": true
+  },
+  "databaseOutage": {
+    "liveness": 200,
+    "readiness": 503,
+    "recovered": 200
+  },
+  "productionDebugReset": 404,
+  "sigterm": {
+    "exitCode": 0,
+    "structuredShutdownComplete": true
+  },
+  "jsonLogLines": 22,
+  "productionDangerousConfig": {
+    "exitCode": 1
+  }
+}

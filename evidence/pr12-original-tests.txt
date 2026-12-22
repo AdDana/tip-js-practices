@@ -1,0 +1,46 @@
+$ npm test
+
+> tip-practice-12@1.0.0 test
+> node --env-file-if-exists=.env --test checks/*.test.js
+
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+✔ health подтверждает соединение с БД (73.628625ms)
+✔ список, фильтры и категории сохраняют контракт ПР10 (20.448541ms)
+✔ GET по id различает неверный, отсутствующий и существующий id (29.327595ms)
+✔ POST создаёт задачу и возвращает Location (37.053507ms)
+✔ PATCH изменяет только переданные поля, включая false (14.264314ms)
+✔ DELETE возвращает 204 без JSON (11.883641ms)
+✔ валидация отклоняет неверный тип, категорию и неизвестное поле (23.151355ms)
+✔ парсер различает media type, пустое тело и сломанный JSON (16.799831ms)
+✔ неподдерживаемый метод сообщает Allow, OPTIONS использует CORS (11.573817ms)
+✔ debug reset выключен по умолчанию и включается явно (16.263875ms)
+✔ коды PostgreSQL переводятся в безопасные ошибки API (31.071659ms)
+.env not found. Continuing without it.
+✔ полный CRUD сохраняется в PostgreSQL (88.208676ms)
+.env not found. Continuing without it.
+✔ escapeLikePattern сохраняет буквальный смысл специальных символов (4.975893ms)
+✔ список без фильтров не содержит WHERE и всегда упорядочен (5.229455ms)
+✔ все фильтры используют последовательные параметры (2.715843ms)
+✔ один фильтр q начинается с $1 (1.030582ms)
+✔ UPDATE отображает поля в фиксированном порядке и id передаёт последним (2.421133ms)
+✔ UPDATE одного boolean-поля не теряет false (0.459148ms)
+✔ UPDATE отклоняет пустой или неизвестный набор изменений (2.960209ms)
+.env not found. Continuing without it.
+✔ ping и категории выполняют фиксированные запросы (5.094997ms)
+✔ getTask не склеивает id с SQL (3.855705ms)
+✔ getTask возвращает null для отсутствующей строки (0.250609ms)
+✔ createTask использует default completed и RETURNING (0.47663ms)
+✔ updateTask и deleteTask учитывают гонку удаления (0.529297ms)
+✔ reset выполняет транзакцию одним client и освобождает его (2.169307ms)
+✔ reset откатывает ошибку и освобождает client (2.253798ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1098.375382
+
+Exit code: 0; signal: none

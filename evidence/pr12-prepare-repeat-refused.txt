@@ -1,0 +1,9 @@
+$ npm run db:prepare
+
+> tip-practice-12@1.0.0 db:prepare
+> node --env-file-if-exists=.env tools/prepare-test-db.mjs
+
+.env not found. Continuing without it.
+Подготовка не выполнена: База не пуста: подготовка отменена, существующие таблицы не изменены.
+
+Exit code: 1; signal: none

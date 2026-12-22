@@ -1,0 +1,49 @@
+name: Practices 13-14 quality and release
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        practice: [practice-13, practice-14]
+    defaults:
+      run:
+        working-directory: ${{ matrix.practice }}
+    services:
+      postgres:
+        image: postgres:18-alpine
+        env:
+          POSTGRES_DB: tip_tasks_test
+          POSTGRES_USER: tip_app
+          POSTGRES_PASSWORD: ci_ephemeral_password
+        options: >-
+          --health-cmd "pg_isready -U tip_app -d tip_tasks_test"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+        ports:
+          - 5432:5432
+    env:
+      DATABASE_URL: postgresql://tip_app:ci_ephemeral_password@127.0.0.1:5432/tip_tasks_test
+      ALLOW_TEST_DB_RESET: 'true'
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: ${{ matrix.practice }}/package-lock.json
+      - run: npm ci
+      - if: matrix.practice == 'practice-13'
+        run: npm run quality && npm run db:prepare && npm run test:db
+      - if: matrix.practice == 'practice-14'
+        run: npm run release:check
+      - if: matrix.practice == 'practice-14'
+        run: docker build --check . && docker build --tag tip-pr14:${{ github.sha }} .

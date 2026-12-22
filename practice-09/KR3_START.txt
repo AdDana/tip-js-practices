@@ -1,0 +1,43 @@
+КР3: задания 3 и 4
+
+Обычная ПР9 по-прежнему поддерживает только чтение (npm start).
+Для КР3 добавлен отдельный режим с POST /api/tasks.
+
+Из папки practice-09:
+  npm ci
+  npm run start:kr3
+
+Открой http://localhost:5505/kr3-check
+Кнопка «3. GET» выполняет запрос completed=true и показывает реальный ответ 200.
+Кнопки «4. POST» отправляют неправильное название и показывают реальный ответ 400.
+После POST клиент дополнительно проверяет GET /api/health.
+
+Проверки:
+  npm run check:unit
+  npm run check:api
+  npm run check:kr3
+
+Вся проверка:
+  npm test
+
+Вывод фактических HTTP-ответов в отдельном терминале при работающем сервере:
+  npm run demo:kr3
+
+Скриншоты вручную:
+1. Открой http://localhost:5505/kr3-check?case=3
+2. Дождись 200 OK. Нажми Win+Shift+S; покажи запрос, JSON и статус 200.
+3. Открой http://localhost:5505/kr3-check?case=4
+4. Дождись 400 Bad Request и строки health 200. Сними второй скриншот.
+Это настоящий HTTP-клиент, а не Postman или DevTools.
+
+Необязательная автоматическая съёмка на своём компьютере:
+  npm install --no-save --package-lock=false playwright
+  npx playwright install chromium
+  npm run screenshots:kr3
+Playwright не добавлен в зависимости проекта и для самой КР3 не нужен.
+Скриншоты сохраняются в screenshots/kr3.
+
+Файлы дополнения: src/kr3-server.js, kr3-check.html, checks/kr3.test.js.
+В src/app.js и src/routes.js дополнение включается параметром allowTaskCreation.
+Валидация тела POST находится в src/validation.js, сохранение — в src/store.js.
+Оригинальные тесты ПР9 не изменялись.

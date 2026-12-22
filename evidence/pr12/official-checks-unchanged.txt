@@ -1,0 +1,8 @@
+Файлы проверок побайтово сопоставлены с официальным starter, полученным через GitHub connector.
+practice-11/checks/schema.check.sql: без изменений
+practice-12/checks/api.test.js: без изменений
+practice-12/checks/database.test.js: без изменений
+practice-12/checks/query-builders.test.js: без изменений
+practice-12/checks/store.test.js: без изменений
+practice-12/checks/support/fake-store.js: без изменений
+practice-12/checks/support/http.js: без изменений

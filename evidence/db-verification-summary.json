@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-21T21:48:26.899Z",
+  "nodeVersion": "v24.24.0",
+  "postgresqlVersion": "18.3",
+  "databases": [
+    "kr4_pack_pr11_test",
+    "kr4_pack_pr12_test"
+  ],
+  "pr11Schema": {
+    "runs": 2,
+    "passedEach": 41,
+    "originalRowsPreserved": true
+  },
+  "pr11Queries": {
+    "originalQueries": 7,
+    "kr4Order": [
+      34,
+      4,
+      13
+    ],
+    "variant2": [
+      16,
+      25
+    ]
+  },
+  "pr12Original": {
+    "passed": 26,
+    "failed": 0,
+    "skipped": 0
+  },
+  "kr4Queries": {
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "partialFilter": {
+      "completed": false
+    }
+  },
+  "kr4Database": {
+    "runs": 2,
+    "passedEach": 1,
+    "failed": 0,
+    "skipped": 0,
+    "ownFixtureOnly": true,
+    "originalRowsPreserved": true
+  },
+  "missingUrl": "fails with exit=1 and skipped=0",
+  "pr12Variant2": {
+    "apiRestarted": true,
+    "directSqlMatchedHttp": true
+  },
+  "pr11UnaffectedByPr12": true,
+  "result": "PASS"
+}

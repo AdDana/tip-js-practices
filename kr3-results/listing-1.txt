@@ -1,0 +1,73 @@
+// Листинг 1. Фрагменты реальных файлов ПР7.
+// App.jsx — состояние и вычисляемая выборка (внутри App).
+  const [tasks, setTasks] = useState(() => initialTasks.map(task => ({ ...task })));
+  const [filters, setFilters] = useState(createInitialFilters);
+  const visibleTasks = selectTasks(tasks, filters);
+
+// App.jsx — передача состояния и обработчика в фильтры (внутри JSX).
+      <TaskFilters filters={filters} categories={categories} onChange={setFilters} />
+
+// App.jsx — передача выбранных задач в список (внутри JSX).
+        <TaskList
+          tasks={visibleTasks}
+          categories={categories}
+          onToggle={handleToggle}
+          onEdit={handleEdit}
+          onDelete={handleDelete}
+        />
+
+// components/TaskFilters.jsx — смена одного поля, остальные сохраняются.
+  function changeField(name, value) {
+    onChange({ ...filters, [name]: value });
+  }
+
+// components/TaskFilters.jsx — кнопки статуса (внутри JSX).
+      <div className="status-filters" role="group" aria-label="Фильтр по статусу">
+        {[
+          ['', 'Все'],
+          ['false', 'В работе'],
+          ['true', 'Завершенные'],
+        ].map(([value, label]) => (
+          <button
+            key={value}
+            type="button"
+            className={filters.completed === value ? 'is-active' : 'secondary'}
+            aria-pressed={filters.completed === value}
+            onClick={() => changeField('completed', value)}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+
+// domain/task-service.js — вычисление выборки.
+export function selectTasks(tasks, filters) {
+  const query = filters.q.trim().toLowerCase();
+
+  return tasks.filter(task => {
+    if (query && !task.title.toLowerCase().includes(query)) return false;
+    // Строка 'false' непустая. Поэтому Boolean(filters.completed) здесь не подходит.
+    if (filters.completed !== '' && task.completed !== (filters.completed === 'true')) return false;
+    if (filters.priority !== '' && task.priority !== filters.priority) return false;
+    if (filters.categoryId !== '' && task.categoryId !== Number(filters.categoryId)) return false;
+    return true;
+  });
+}
+
+// components/TaskList.jsx — условный вывод (внутри JSX).
+      {tasks.length === 0 ? (
+        <p className="empty">Список задач пуст</p>
+      ) : (
+        <ul className="task-list">
+          {tasks.map(task => (
+            <TaskItem
+              key={task.id}
+              task={task}
+              categoryName={categories.find(category => category.id === task.categoryId)?.name ?? 'Без категории'}
+              onToggle={onToggle}
+              onEdit={onEdit}
+              onDelete={onDelete}
+            />
+          ))}
+        </ul>
+      )}

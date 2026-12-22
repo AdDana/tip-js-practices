@@ -1,0 +1,85 @@
+
+GET http://localhost:5505/api/tasks?completed=true
+HTTP 200 OK
+{
+  "data": [
+    {
+      "id": 1,
+      "title": "Изучить функции",
+      "completed": true,
+      "priority": "medium",
+      "categoryId": 1
+    },
+    {
+      "id": 10,
+      "title": "Оформить README",
+      "completed": true,
+      "priority": "medium",
+      "categoryId": 3
+    },
+    {
+      "id": 16,
+      "title": "Проверить учебный API",
+      "completed": true,
+      "priority": "high",
+      "categoryId": 2
+    },
+    {
+      "id": 25,
+      "title": "Исправить обработку ошибок",
+      "completed": true,
+      "priority": "high",
+      "categoryId": 2
+    },
+    {
+      "id": 31,
+      "title": "Сверить отчёт",
+      "completed": true,
+      "priority": "low",
+      "categoryId": 3
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "filters": {
+      "completed": true,
+      "priority": null,
+      "categoryId": null,
+      "q": ""
+    }
+  }
+}
+
+POST http://localhost:5505/api/tasks
+Тело запроса: {"title":"   ","priority":"high","categoryId":1}
+HTTP 400 Bad Request
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Некорректные данные задачи.",
+    "details": {
+      "title": "Название должно содержать от 1 до 100 символов после trim()."
+    }
+  }
+}
+
+POST http://localhost:5505/api/tasks
+Тело запроса: {"priority":"high","categoryId":1}
+HTTP 400 Bad Request
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Некорректные данные задачи.",
+    "details": {
+      "title": "Название должно содержать от 1 до 100 символов после trim()."
+    }
+  }
+}
+
+GET http://localhost:5505/api/health
+HTTP 200 OK
+{
+  "data": {
+    "status": "ok"
+  }
+}

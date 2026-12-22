@@ -1,0 +1,25 @@
+{
+  "practice": "10",
+  "results": [
+    {
+      "command": "npm run check:read",
+      "exitCode": 0,
+      "log": "final-check-read.log"
+    },
+    {
+      "command": "npm run check:write",
+      "exitCode": 0,
+      "log": "final-check-write.log"
+    },
+    {
+      "command": "npm run check:integration",
+      "exitCode": 0,
+      "log": "final-check-integration.log"
+    },
+    {
+      "command": "npm run test",
+      "exitCode": 0,
+      "log": "final-test.log"
+    }
+  ]
+}

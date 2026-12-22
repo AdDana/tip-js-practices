@@ -1,0 +1,89 @@
+$ npm run variant:prepare
+
+> tip-practice-12@1.0.0 variant:prepare
+> node --env-file-if-exists=.env examples/variant-2.js prepare
+
+.env not found. Continuing without it.
+GET /api/tasks?completed=true: 200
+{
+  "data": [
+    {
+      "id": 1,
+      "title": "Изучить функции",
+      "completed": true,
+      "priority": "medium",
+      "categoryId": 1
+    },
+    {
+      "id": 10,
+      "title": "Оформить README",
+      "completed": true,
+      "priority": "medium",
+      "categoryId": 3
+    },
+    {
+      "id": 16,
+      "title": "Проверить учебный API",
+      "completed": true,
+      "priority": "high",
+      "categoryId": 2
+    },
+    {
+      "id": 25,
+      "title": "Исправить обработку ошибок",
+      "completed": true,
+      "priority": "high",
+      "categoryId": 2
+    },
+    {
+      "id": 31,
+      "title": "Сверить отчёт",
+      "completed": true,
+      "priority": "low",
+      "categoryId": 3
+    }
+  ],
+  "meta": {
+    "total": 5,
+    "filters": {
+      "completed": true,
+      "priority": null,
+      "categoryId": null,
+      "q": ""
+    }
+  }
+}
+PATCH /api/tasks/16: 200
+{
+  "data": {
+    "id": 16,
+    "title": "Проверить PostgreSQL — вариант 2",
+    "completed": true,
+    "priority": "high",
+    "categoryId": 2
+  }
+}
+PATCH /api/tasks/16: 400
+{
+  "error": {
+    "code": "VALIDATION_ERROR",
+    "message": "Проверьте данные задачи.",
+    "details": {
+      "priority": "Приоритет должен быть low, medium или high."
+    }
+  }
+}
+GET /api/tasks/16: 200
+{
+  "data": {
+    "id": 16,
+    "title": "Проверить PostgreSQL — вариант 2",
+    "completed": true,
+    "priority": "high",
+    "categoryId": 2
+  }
+}
+Подготовка выполнена. Теперь остановите API через Ctrl+C и запустите npm start снова.
+После перезапуска выполните npm run variant:verify.
+
+Exit code: 0; signal: none

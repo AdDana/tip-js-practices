@@ -1,0 +1,35 @@
+import express from 'express';
+import { fileURLToPath } from 'node:url';
+import { createStore } from './store.js';
+import { createRouter } from './routes.js';
+import { ApiError, errorHandler } from './errors.js';
+
+export function createApp({ store = createStore(), allowTaskCreation = false } = {}) {
+  const app = express();
+  app.disable('x-powered-by');
+  app.disable('etag');
+  app.set('case sensitive routing', true);
+  app.use((req, res, next) => {
+    res.set({
+      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Methods': allowTaskCreation ? 'GET, HEAD, OPTIONS, POST' : 'GET, HEAD, OPTIONS',
+      'Access-Control-Allow-Headers': 'Accept, Content-Type',
+      'Cache-Control': 'no-store',
+      'X-Content-Type-Options': 'nosniff',
+    });
+    if (req.method === 'OPTIONS') return res.status(204).end();
+    next();
+  });
+  // Дополнение для КР3 включается отдельно: обычная ПР9 остаётся read-only.
+  if (allowTaskCreation) {
+    app.use(express.json({ limit: '20kb' }));
+    app.get('/kr3-check', (req, res) => {
+      res.sendFile(fileURLToPath(new URL('../kr3-check.html', import.meta.url)));
+    });
+  }
+  app.use('/api', createRouter(store, { allowTaskCreation }));
+  app.use((req, res, next) => next(new ApiError(404, 'ROUTE_NOT_FOUND', 'Маршрут не найден.')));
+  app.use(errorHandler);
+  return app;
+}
+

@@ -1,0 +1,50 @@
+// КР5. Точные фрагменты practice-13/tools/demo-transaction.mjs.
+// Импорты и промежуточный console.log см. в полном файле.
+// Это фрагмент для отчета, а не отдельная программа.
+const pool = createPool(requireTestDatabaseUrl());
+let client;
+let transactionOpen = false;
+try {
+  client = await pool.connect();
+  await client.query('BEGIN');
+  transactionOpen = true;
+  const selected = await client.query(
+    'SELECT id, title, completed, priority, category_id FROM public.tasks ORDER BY id LIMIT 1 FOR UPDATE',
+  );
+  const before = selected.rows[0];
+  assert.ok(before, 'Перед демонстрацией загрузите исходный набор в тестовую базу.');
+  const changed = await client.query(
+    'UPDATE public.tasks SET title = $1 WHERE id = $2 RETURNING title',
+    ['Временное изменение: должно откатиться', before.id],
+  );
+  assert.equal(changed.rows[0].title, 'Временное изменение: должно откатиться');
+
+  let failedAsExpected = false;
+  try {
+    // Категории имеют положительные id; category_id=0 нарушает внешний ключ.
+    await client.query('UPDATE public.tasks SET category_id = $1 WHERE id = $2', [0, before.id]);
+  } catch (error) {
+    assert.equal(error.code, '23503', 'Ожидалось нарушение внешнего ключа PostgreSQL.');
+    failedAsExpected = true;
+  }
+  assert.equal(failedAsExpected, true, 'Неверная категория неожиданно принята базой.');
+  await client.query('ROLLBACK');
+  transactionOpen = false;
+  const restored = await client.query(
+    'SELECT id, title, completed, priority, category_id FROM public.tasks WHERE id = $1',
+    [before.id],
+  );
+  assert.deepEqual(restored.rows[0], before);
+
+// Завершающий блок исходного скрипта:
+} finally {
+  try {
+    if (transactionOpen) {
+      await client.query('ROLLBACK');
+    }
+  } finally {
+    client?.release();
+    await pool.end();
+  }
+}
+console.log('client.release() и pool.end() выполнены.');

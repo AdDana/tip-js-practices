@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "body": {
+    "data": {
+      "id": 4,
+      "title": "Подготовить модель задач",
+      "completed": true,
+      "priority": "high",
+      "categoryId": 2
+    }
+  }
+}

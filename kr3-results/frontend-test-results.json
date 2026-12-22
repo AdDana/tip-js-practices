@@ -1,0 +1,24 @@
+{
+  "method": "Node.js, React 19, JSDOM; actual App components; practice-08 uses the running local API",
+  "browserScreenshot": false,
+  "checks": [
+    "PR7: initial variant 2 shows 5 completed tasks; Завершенные has aria-pressed=true",
+    "PR7: button Все gives 12 tasks",
+    "PR7: button В работе gives 7 tasks",
+    "PR7: button Завершенные gives 5 tasks",
+    "PR7: status button preserves priority filter",
+    "PR7: empty tasks render Список задач пуст without task list",
+    "PR8: actual diagnostic effect logs true 0 before API loading, then false 5 after loading",
+    "PR8: 5 completed cards rendered from the running API"
+  ],
+  "logs": [
+    [
+      true,
+      0
+    ],
+    [
+      false,
+      5
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "practice": "13",
+  "results": [
+    {
+      "command": "npm run test:variant",
+      "exitCode": 0,
+      "log": "mutation-green-test-variant.log"
+    }
+  ]
+}

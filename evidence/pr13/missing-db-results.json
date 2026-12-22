@@ -1,0 +1,10 @@
+{
+  "practice": "13",
+  "results": [
+    {
+      "command": "npm run test:db",
+      "exitCode": 1,
+      "log": "missing-db-test-db.log"
+    }
+  ]
+}

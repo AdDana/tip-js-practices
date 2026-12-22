@@ -1,0 +1,235 @@
+[
+  {
+    "query": "Q1",
+    "rows": [
+      {
+        "id": 1,
+        "title": "Изучить функции",
+        "completed": true,
+        "priority": "medium",
+        "category_id": 1,
+        "category_name": "Учёба"
+      },
+      {
+        "id": 4,
+        "title": "Подготовить модель задач",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 7,
+        "title": "Проверить методы массивов",
+        "completed": false,
+        "priority": "low",
+        "category_id": 1,
+        "category_name": "Учёба"
+      },
+      {
+        "id": 10,
+        "title": "Оформить README",
+        "completed": true,
+        "priority": "medium",
+        "category_id": 3,
+        "category_name": "Организация"
+      },
+      {
+        "id": 13,
+        "title": "Разобрать Promise",
+        "completed": false,
+        "priority": "high",
+        "category_id": 1,
+        "category_name": "Учёба"
+      },
+      {
+        "id": 16,
+        "title": "Проверить учебный API",
+        "completed": true,
+        "priority": "high",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 19,
+        "title": "Описать контракт запросов",
+        "completed": false,
+        "priority": "medium",
+        "category_id": 3,
+        "category_name": "Организация"
+      },
+      {
+        "id": 22,
+        "title": "Подготовить демонстрацию",
+        "completed": false,
+        "priority": "low",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 25,
+        "title": "Исправить обработку ошибок",
+        "completed": true,
+        "priority": "high",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 28,
+        "title": "Добавить фильтры API",
+        "completed": false,
+        "priority": "medium",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 31,
+        "title": "Сверить отчёт",
+        "completed": true,
+        "priority": "low",
+        "category_id": 3,
+        "category_name": "Организация"
+      },
+      {
+        "id": 34,
+        "title": "Провести рефакторинг клиента",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2,
+        "category_name": "Проект"
+      }
+    ]
+  },
+  {
+    "query": "Q2",
+    "rows": [
+      {
+        "id": 4,
+        "title": "Подготовить модель задач",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2
+      },
+      {
+        "id": 34,
+        "title": "Провести рефакторинг клиента",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2
+      }
+    ]
+  },
+  {
+    "query": "Q3",
+    "rows": [
+      {
+        "id": 7,
+        "title": "Проверить методы массивов",
+        "completed": false,
+        "priority": "low",
+        "category_id": 1
+      },
+      {
+        "id": 16,
+        "title": "Проверить учебный API",
+        "completed": true,
+        "priority": "high",
+        "category_id": 2
+      }
+    ]
+  },
+  {
+    "query": "Q4",
+    "rows": [
+      {
+        "id": 1,
+        "name": "Учёба",
+        "task_count": "3"
+      },
+      {
+        "id": 2,
+        "name": "Проект",
+        "task_count": "6"
+      },
+      {
+        "id": 3,
+        "name": "Организация",
+        "task_count": "3"
+      }
+    ]
+  },
+  {
+    "query": "Q5",
+    "rows": [
+      {
+        "id": 1,
+        "name": "Учёба",
+        "completed_count": "1",
+        "active_count": "2"
+      },
+      {
+        "id": 2,
+        "name": "Проект",
+        "completed_count": "2",
+        "active_count": "4"
+      },
+      {
+        "id": 3,
+        "name": "Организация",
+        "completed_count": "2",
+        "active_count": "1"
+      }
+    ]
+  },
+  {
+    "query": "Q6",
+    "rows": [
+      {
+        "id": 2,
+        "name": "Проект",
+        "task_count": "6"
+      }
+    ]
+  },
+  {
+    "query": "Q7",
+    "rows": [
+      {
+        "id": 4,
+        "title": "Подготовить модель задач",
+        "completed": false,
+        "priority": "high",
+        "categoryId": 2
+      }
+    ]
+  },
+  {
+    "query": "KR4",
+    "rows": [
+      {
+        "id": 34,
+        "title": "Провести рефакторинг клиента",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2,
+        "created_at": "2025-01-01T09:00:00.000Z"
+      },
+      {
+        "id": 4,
+        "title": "Подготовить модель задач",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2,
+        "created_at": "2025-01-02T09:00:00.000Z"
+      },
+      {
+        "id": 13,
+        "title": "Разобрать Promise",
+        "completed": false,
+        "priority": "high",
+        "category_id": 1,
+        "created_at": "2025-01-03T09:00:00.000Z"
+      }
+    ]
+  }
+]

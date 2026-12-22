@@ -1,0 +1,354 @@
+{
+  "repository": "adyshkins/TIP-JS",
+  "treeSha": "37fd64e6f09e728e60e6304d50eda07c398bbd1c",
+  "files": [
+    {
+      "path": "practices/practice-10/starter/practice-10/.env.example",
+      "relative": "practice-10/.env.example",
+      "sha": "008c6b3d7d8c150675ef928ac17c23957600c89e",
+      "size": 14
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/.gitignore",
+      "relative": "practice-10/.gitignore",
+      "sha": "2e8157a95e18808dc4b1f54240b22594b18bb6d0",
+      "size": 25
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/README.md",
+      "relative": "practice-10/README.md",
+      "sha": "06790c83e7ecfb6b735bcc12099411694afc3d1f",
+      "size": 4200
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/checks/integration.test.js",
+      "relative": "practice-10/checks/integration.test.js",
+      "sha": "e174e64db84e8d1b464a8c5d6ff95ce8e6f11944",
+      "size": 3586
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/checks/read-api.test.js",
+      "relative": "practice-10/checks/read-api.test.js",
+      "sha": "0d3d033f40102dc3788075bf7fc788d085f919b1",
+      "size": 6866
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/checks/read-unit.test.js",
+      "relative": "practice-10/checks/read-unit.test.js",
+      "sha": "efb28654d9731d89697d4ed510a3411b8441c17c",
+      "size": 3783
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/checks/support/api-client.js",
+      "relative": "practice-10/checks/support/api-client.js",
+      "sha": "e6c6366f6c15d615694cb11527ab40b3a8864a7d",
+      "size": 3598
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/checks/support/http.js",
+      "relative": "practice-10/checks/support/http.js",
+      "sha": "5d50a793a14bede3f0fd01b88de0e731890539b7",
+      "size": 981
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/checks/support/task-api.js",
+      "relative": "practice-10/checks/support/task-api.js",
+      "sha": "4f694c7120433aaa695a8e3999f4dc029fd44a23",
+      "size": 3982
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/checks/write-api.test.js",
+      "relative": "practice-10/checks/write-api.test.js",
+      "sha": "4fa2e77bbb37472c1d484a7bf0789c60ac1505d1",
+      "size": 10437
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/checks/write-unit.test.js",
+      "relative": "practice-10/checks/write-unit.test.js",
+      "sha": "e59ab211dde8b93590c0114f65ca7e37c6259a33",
+      "size": 5584
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/examples/patch.js",
+      "relative": "practice-10/examples/patch.js",
+      "sha": "ce9eec35c357a33093da8a8303656ec1649b010c",
+      "size": 588
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/package-lock.json",
+      "relative": "practice-10/package-lock.json",
+      "sha": "0d3a7aecab76206cbc323fc82e576d81d6967062",
+      "size": 31068
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/package.json",
+      "relative": "practice-10/package.json",
+      "sha": "d1a5f35f3662a8381e61d2096662b902b5f9220d",
+      "size": 598
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/app.js",
+      "relative": "practice-10/src/app.js",
+      "sha": "a879e03d3e8053fde321243e73efe79c0e2a4979",
+      "size": 997
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/data.js",
+      "relative": "practice-10/src/data.js",
+      "sha": "6b020175acbf97d2cf8297bc86352d89b8ecf6a3",
+      "size": 1803
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/errors.js",
+      "relative": "practice-10/src/errors.js",
+      "sha": "b942de2dc84e647774ed50e1c4a10eea30654435",
+      "size": 2047
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/json-body.js",
+      "relative": "practice-10/src/json-body.js",
+      "sha": "a02676dbfba3ae0b801ee5946c319619111a1ebb",
+      "size": 785
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/routes.js",
+      "relative": "practice-10/src/routes.js",
+      "sha": "bf7bd67b572f6f6595b470cc6176eea9bf3ea19b",
+      "size": 1588
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/server.js",
+      "relative": "practice-10/src/server.js",
+      "sha": "81abcf114cf2eb35c25ce4da31830f7ecff17258",
+      "size": 717
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/store.js",
+      "relative": "practice-10/src/store.js",
+      "sha": "db2d749f1b049b03b185eb803bd235734ad2e0b3",
+      "size": 1937
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/task-resource.js",
+      "relative": "practice-10/src/task-resource.js",
+      "sha": "6408516ebd1e14a0ad0cf5a78fd949d1eeb0e1cd",
+      "size": 608
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/task-service.js",
+      "relative": "practice-10/src/task-service.js",
+      "sha": "87ddab0ad90e7593304eafff37c2bc9bc48fb8dd",
+      "size": 584
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/task-validation.js",
+      "relative": "practice-10/src/task-validation.js",
+      "sha": "e5267409ae1ba00d5fc07bff3de115df9ce08516",
+      "size": 831
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/validation.js",
+      "relative": "practice-10/src/validation.js",
+      "sha": "96b8da69561898ecabf4548163077e8f325f9307",
+      "size": 2032
+    },
+    {
+      "path": "practices/practice-10/starter/practice-10/src/write-routes.js",
+      "relative": "practice-10/src/write-routes.js",
+      "sha": "0f7f1af7a51c6d99cb82b00de310829cfcec0dff",
+      "size": 1178
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/.env.example",
+      "relative": "practice-13/.env.example",
+      "sha": "e932338bc1d79f8370711fd8690b55ed72804e9a",
+      "size": 107
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/.gitignore",
+      "relative": "practice-13/.gitignore",
+      "sha": "f33283f965b3f4a1e1055b180862cae0af274a11",
+      "size": 35
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/.prettierignore",
+      "relative": "practice-13/.prettierignore",
+      "sha": "116220c31a2dc55e31bf9fca1d555f87d481844d",
+      "size": 42
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/README.md",
+      "relative": "practice-13/README.md",
+      "sha": "2c4cb7bf7964be4dcd85d437280cdc3ce4528c90",
+      "size": 3814
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/eslint.config.js",
+      "relative": "practice-13/eslint.config.js",
+      "sha": "084dcb58d00da587928a8a15952a5f71ebfc2806",
+      "size": 649
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/examples/persistence.js",
+      "relative": "practice-13/examples/persistence.js",
+      "sha": "6b5407f8a04cd626f9e9dc7e43592a96e88a59af",
+      "size": 846
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/package-lock.json",
+      "relative": "practice-13/package-lock.json",
+      "sha": "f2b811345faac2d601c36320e9acd65303cbdbfa",
+      "size": 71514
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/package.json",
+      "relative": "practice-13/package.json",
+      "sha": "cdcb20a22070f01927e47b8bf79676c0cb487c04",
+      "size": 1401
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/prettier.config.js",
+      "relative": "practice-13/prettier.config.js",
+      "sha": "888cab626a3220b6325792fceb99d36ad35bac03",
+      "size": 84
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/sql/01_schema.sql",
+      "relative": "practice-13/sql/01_schema.sql",
+      "sha": "3f44f22dcd055d9d35c5f7fdd19c434f7120bf12",
+      "size": 1157
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/sql/02_seed.sql",
+      "relative": "practice-13/sql/02_seed.sql",
+      "sha": "c98acfd9e67f30adb33c596f44524a9daa309ceb",
+      "size": 1326
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/app.js",
+      "relative": "practice-13/src/app.js",
+      "sha": "e97f86c04578f235995cba009a83951495173bf0",
+      "size": 1116
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/config.js",
+      "relative": "practice-13/src/config.js",
+      "sha": "d5128eef930aa530a896b60909cbc8f59562ff6b",
+      "size": 1033
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/db.js",
+      "relative": "practice-13/src/db.js",
+      "sha": "37b2a3748ada1333c6c90abf54c8380cf95a8279",
+      "size": 399
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/errors.js",
+      "relative": "practice-13/src/errors.js",
+      "sha": "2b0874c908d895ee29ab9a648cd2723bd0532764",
+      "size": 2602
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/json-body.js",
+      "relative": "practice-13/src/json-body.js",
+      "sha": "32a02a76ce4e93a7db47431dcf5aad6e08fb0e1d",
+      "size": 701
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/query-builders.js",
+      "relative": "practice-13/src/query-builders.js",
+      "sha": "7a10a695a2c311e10279fac994a01e26bbbf9a2b",
+      "size": 2211
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/routes.js",
+      "relative": "practice-13/src/routes.js",
+      "sha": "b715615c546629b75a9f6668c4d63320cc38dcd0",
+      "size": 2914
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/server.js",
+      "relative": "practice-13/src/server.js",
+      "sha": "39d0670f214fa52f5ea5d2ef49a637a16fa37e8f",
+      "size": 1334
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/store.js",
+      "relative": "practice-13/src/store.js",
+      "sha": "229de1de194584cc0bfc25b11118333dbd2a90bd",
+      "size": 4518
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/task-resource.js",
+      "relative": "practice-13/src/task-resource.js",
+      "sha": "789c62fce115baadd5a8cf4dc90b7282ef202c6f",
+      "size": 518
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/task-validation.js",
+      "relative": "practice-13/src/task-validation.js",
+      "sha": "664cd1b8298b3c820ebc748ae0770e38d30805ca",
+      "size": 3061
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/src/validation.js",
+      "relative": "practice-13/src/validation.js",
+      "sha": "deae2aa680d4eceb8556c98e1251632347b2fd0b",
+      "size": 2161
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/tests/database/postgres.test.js",
+      "relative": "practice-13/tests/database/postgres.test.js",
+      "sha": "8822974cb59a4404992ba4c6085f370000577c84",
+      "size": 1251
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/tests/integration/api.test.js",
+      "relative": "practice-13/tests/integration/api.test.js",
+      "sha": "03fe0189b11d9820c6a0fd93ab5b435200c96eb5",
+      "size": 4418
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/tests/support/fake-store.js",
+      "relative": "practice-13/tests/support/fake-store.js",
+      "sha": "cbfd4847b9979ccaa122373f205c744bc4cc85b8",
+      "size": 2218
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/tests/support/http.js",
+      "relative": "practice-13/tests/support/http.js",
+      "sha": "82914c941ce7f02251185a2ccc69377b9f6d86dd",
+      "size": 625
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/tests/unit/config.test.js",
+      "relative": "practice-13/tests/unit/config.test.js",
+      "sha": "65357ff80a0652dd193bbe2c15d15f16240adad6",
+      "size": 1133
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/tests/unit/query-builders.test.js",
+      "relative": "practice-13/tests/unit/query-builders.test.js",
+      "sha": "2258ab787323bb3bfedf653088f60f46729c3d33",
+      "size": 2095
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/tests/unit/store.test.js",
+      "relative": "practice-13/tests/unit/store.test.js",
+      "sha": "3801e13bdcb0fea4ce47a0187299eab941d8ac8f",
+      "size": 3520
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/tests/unit/validation.test.js",
+      "relative": "practice-13/tests/unit/validation.test.js",
+      "sha": "bd9f8e3cb7de598fb9571166ec3dd5f07f0afee7",
+      "size": 2971
+    },
+    {
+      "path": "practices/practice-13/starter/practice-13/tools/check-test-markers.mjs",
+      "relative": "practice-13/tools/check-test-markers.mjs",
+      "sha": "7c5c202ca9ced26b543b6177d0e059e1d18cce06",
+      "size": 1317
+    }
+  ]
+}

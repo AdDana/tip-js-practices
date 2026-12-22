@@ -1,0 +1,25 @@
+{
+  "realPostgreSQL": true,
+  "results": [
+    {
+      "command": "npm run db:prepare",
+      "exitCode": 0,
+      "log": "postgres-db-prepare.log"
+    },
+    {
+      "command": "npm run test:db",
+      "exitCode": 0,
+      "log": "postgres-test-db.log"
+    },
+    {
+      "command": "npm run test:db:api",
+      "exitCode": 0,
+      "log": "postgres-test-db-api.log"
+    },
+    {
+      "command": "npm run demo:transaction",
+      "exitCode": 0,
+      "log": "postgres-demo-transaction.log"
+    }
+  ]
+}

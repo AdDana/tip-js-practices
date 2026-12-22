@@ -1,0 +1,20 @@
+{
+  "practice": "13",
+  "results": [
+    {
+      "command": "npm run test",
+      "exitCode": 0,
+      "log": "baseline-test.log"
+    },
+    {
+      "command": "npm run test:coverage",
+      "exitCode": 1,
+      "log": "baseline-test-coverage.log"
+    },
+    {
+      "command": "npm run check:markers",
+      "exitCode": 1,
+      "log": "baseline-check-markers.log"
+    }
+  ]
+}

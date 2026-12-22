@@ -1,0 +1,197 @@
+{
+  "queryTests": "✔ escapeLikePattern сохраняет буквальный смысл специальных символов (0.819229ms)\n✔ список без фильтров не содержит WHERE и всегда упорядочен (0.636807ms)\n✔ все фильтры используют последовательные параметры (0.294508ms)\n✔ один фильтр q начинается с $1 (0.125527ms)\n✔ UPDATE отображает поля в фиксированном порядке и id передаёт последним (0.233848ms)\n✔ UPDATE одного boolean-поля не теряет false (0.136183ms)\n✔ UPDATE отклоняет пустой или неизвестный набор изменений (0.320667ms)\n✔ ping и категории выполняют фиксированные запросы (0.876663ms)\n✔ getTask не склеивает id с SQL (0.688033ms)\n✔ getTask возвращает null для отсутствующей строки (0.092618ms)\n✔ createTask использует default completed и RETURNING (0.182752ms)\n✔ updateTask и deleteTask учитывают гонку удаления (0.364723ms)\n✔ reset выполняет транзакцию одним client и освобождает его (0.418312ms)\n✔ reset откатывает ошибку и освобождает client (0.573674ms)\nℹ tests 14\nℹ suites 0\nℹ pass 14\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 82.17276\n",
+  "apiTests": "✔ health подтверждает соединение с БД (21.943947ms)\n✔ список, фильтры и категории сохраняют контракт ПР10 (7.796135ms)\n✔ GET по id различает неверный, отсутствующий и существующий id (8.972545ms)\n✔ POST создаёт задачу и возвращает Location (12.247546ms)\n✔ PATCH изменяет только переданные поля, включая false (4.184714ms)\n✔ DELETE возвращает 204 без JSON (6.030955ms)\n✔ валидация отклоняет неверный тип, категорию и неизвестное поле (11.016105ms)\n✔ парсер различает media type, пустое тело и сломанный JSON (6.754064ms)\n✔ неподдерживаемый метод сообщает Allow, OPTIONS использует CORS (4.514975ms)\n✔ debug reset выключен по умолчанию и включается явно (4.887259ms)\n✔ коды PostgreSQL переводятся в безопасные ошибки API (8.984833ms)\nℹ tests 11\nℹ suites 0\nℹ pass 11\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 219.339832\n",
+  "databaseTests": "✔ полный CRUD сохраняется в PostgreSQL (25.056135ms)\nℹ tests 1\nℹ suites 0\nℹ pass 1\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 126.524889\n",
+  "allTests": "✔ health подтверждает соединение с БД (21.258578ms)\n✔ список, фильтры и категории сохраняют контракт ПР10 (9.444141ms)\n✔ GET по id различает неверный, отсутствующий и существующий id (8.49855ms)\n✔ POST создаёт задачу и возвращает Location (13.231859ms)\n✔ PATCH изменяет только переданные поля, включая false (4.162565ms)\n✔ DELETE возвращает 204 без JSON (3.612874ms)\n✔ валидация отклоняет неверный тип, категорию и неизвестное поле (8.463598ms)\n✔ парсер различает media type, пустое тело и сломанный JSON (5.015189ms)\n✔ неподдерживаемый метод сообщает Allow, OPTIONS использует CORS (3.101703ms)\n✔ debug reset выключен по умолчанию и включается явно (3.299648ms)\n✔ коды PostgreSQL переводятся в безопасные ошибки API (5.056751ms)\n✔ полный CRUD сохраняется в PostgreSQL (30.88785ms)\n✔ escapeLikePattern сохраняет буквальный смысл специальных символов (0.653461ms)\n✔ список без фильтров не содержит WHERE и всегда упорядочен (0.527374ms)\n✔ все фильтры используют последовательные параметры (0.316671ms)\n✔ один фильтр q начинается с $1 (0.433014ms)\n✔ UPDATE отображает поля в фиксированном порядке и id передаёт последним (0.359875ms)\n✔ UPDATE одного boolean-поля не теряет false (0.294539ms)\n✔ UPDATE отклоняет пустой или неизвестный набор изменений (0.424311ms)\n✔ ping и категории выполняют фиксированные запросы (1.180997ms)\n✔ getTask не склеивает id с SQL (0.629096ms)\n✔ getTask возвращает null для отсутствующей строки (0.115301ms)\n✔ createTask использует default completed и RETURNING (0.293326ms)\n✔ updateTask и deleteTask учитывают гонку удаления (0.331614ms)\n✔ reset выполняет транзакцию одним client и освобождает его (0.561435ms)\n✔ reset откатывает ошибку и освобождает client (0.57148ms)\nℹ tests 26\nℹ suites 0\nℹ pass 26\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 217.500402\n",
+  "missingConfiguration": {
+    "exitCode": 1,
+    "message": "API не запущен: Не задан DATABASE_URL. Создайте .env по образцу .env.example."
+  },
+  "resetDisabled": {
+    "method": "POST",
+    "path": "/api/debug/reset",
+    "status": 404,
+    "location": null,
+    "body": {
+      "error": {
+        "code": "ROUTE_NOT_FOUND",
+        "message": "Маршрут не найден."
+      }
+    }
+  },
+  "health": {
+    "method": "GET",
+    "path": "/api/health",
+    "status": 200,
+    "location": null,
+    "body": {
+      "data": {
+        "status": "ok",
+        "database": "connected"
+      }
+    }
+  },
+  "combinedFilter": {
+    "method": "GET",
+    "path": "/api/tasks?completed=false&priority=high&categoryId=2&q=%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C",
+    "status": 200,
+    "location": null,
+    "body": {
+      "data": [
+        {
+          "id": 4,
+          "title": "Подготовить модель задач",
+          "completed": false,
+          "priority": "high",
+          "categoryId": 2
+        }
+      ],
+      "meta": {
+        "total": 1,
+        "filters": {
+          "completed": false,
+          "priority": "high",
+          "categoryId": 2,
+          "q": "модель"
+        }
+      }
+    }
+  },
+  "variantPrepare": "GET /api/tasks?completed=true: 200\n{\n  \"data\": [\n    {\n      \"id\": 1,\n      \"title\": \"Изучить функции\",\n      \"completed\": true,\n      \"priority\": \"medium\",\n      \"categoryId\": 1\n    },\n    {\n      \"id\": 10,\n      \"title\": \"Оформить README\",\n      \"completed\": true,\n      \"priority\": \"medium\",\n      \"categoryId\": 3\n    },\n    {\n      \"id\": 16,\n      \"title\": \"Проверить учебный API\",\n      \"completed\": true,\n      \"priority\": \"high\",\n      \"categoryId\": 2\n    },\n    {\n      \"id\": 25,\n      \"title\": \"Исправить обработку ошибок\",\n      \"completed\": true,\n      \"priority\": \"high\",\n      \"categoryId\": 2\n    },\n    {\n      \"id\": 31,\n      \"title\": \"Сверить отчёт\",\n      \"completed\": true,\n      \"priority\": \"low\",\n      \"categoryId\": 3\n    }\n  ],\n  \"meta\": {\n    \"total\": 5,\n    \"filters\": {\n      \"completed\": true,\n      \"priority\": null,\n      \"categoryId\": null,\n      \"q\": \"\"\n    }\n  }\n}\nPATCH /api/tasks/16: 200\n{\n  \"data\": {\n    \"id\": 16,\n    \"title\": \"Проверить PostgreSQL — вариант 2\",\n    \"completed\": true,\n    \"priority\": \"high\",\n    \"categoryId\": 2\n  }\n}\nPATCH /api/tasks/16: 400\n{\n  \"error\": {\n    \"code\": \"VALIDATION_ERROR\",\n    \"message\": \"Проверьте данные задачи.\",\n    \"details\": {\n      \"priority\": \"Приоритет должен быть low, medium или high.\"\n    }\n  }\n}\nGET /api/tasks/16: 200\n{\n  \"data\": {\n    \"id\": 16,\n    \"title\": \"Проверить PostgreSQL — вариант 2\",\n    \"completed\": true,\n    \"priority\": \"high\",\n    \"categoryId\": 2\n  }\n}\nПодготовка выполнена. Теперь остановите API через Ctrl+C и запустите npm start снова.\nПосле перезапуска выполните npm run variant:verify.\n",
+  "created": {
+    "method": "POST",
+    "path": "/api/tasks",
+    "status": 201,
+    "location": "/api/tasks/35",
+    "body": {
+      "data": {
+        "id": 35,
+        "title": "Проверить 50%_готово\\да",
+        "completed": false,
+        "priority": "high",
+        "categoryId": 2
+      }
+    }
+  },
+  "literalSearch": {
+    "method": "GET",
+    "path": "/api/tasks?q=50%25_%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BE%5C%D0%B4%D0%B0",
+    "status": 200,
+    "location": null,
+    "body": {
+      "data": [
+        {
+          "id": 35,
+          "title": "Проверить 50%_готово\\да",
+          "completed": false,
+          "priority": "high",
+          "categoryId": 2
+        }
+      ],
+      "meta": {
+        "total": 1,
+        "filters": {
+          "completed": null,
+          "priority": null,
+          "categoryId": null,
+          "q": "50%_готово\\да"
+        }
+      }
+    }
+  },
+  "updated": {
+    "method": "PATCH",
+    "path": "/api/tasks/35",
+    "status": 200,
+    "location": null,
+    "body": {
+      "data": {
+        "id": 35,
+        "title": "Проверить 50%_готово\\да",
+        "completed": true,
+        "priority": "high",
+        "categoryId": 2
+      }
+    }
+  },
+  "invalidCategory": {
+    "method": "POST",
+    "path": "/api/tasks",
+    "status": 400,
+    "location": null,
+    "body": {
+      "error": {
+        "code": "VALIDATION_ERROR",
+        "message": "Проверьте данные задачи.",
+        "details": {
+          "categoryId": "Категория не найдена."
+        }
+      }
+    }
+  },
+  "realProcessRestart": {
+    "firstPid": 167,
+    "secondPid": 184,
+    "differentProcesses": true
+  },
+  "afterRestart": {
+    "method": "GET",
+    "path": "/api/tasks/35",
+    "status": 200,
+    "location": null,
+    "body": {
+      "data": {
+        "id": 35,
+        "title": "Проверить 50%_готово\\да",
+        "completed": true,
+        "priority": "high",
+        "categoryId": 2
+      }
+    }
+  },
+  "variantVerify": "GET /api/tasks/16: 200\n{\n  \"data\": {\n    \"id\": 16,\n    \"title\": \"Проверить PostgreSQL — вариант 2\",\n    \"completed\": true,\n    \"priority\": \"high\",\n    \"categoryId\": 2\n  }\n}\nПрямой SELECT из PostgreSQL совпадает с HTTP-ответом:\n{\n  \"id\": 16,\n  \"title\": \"Проверить PostgreSQL — вариант 2\",\n  \"completed\": true,\n  \"priority\": \"high\",\n  \"categoryId\": 2\n}\nPASS: новое название и completed=true сохранены. Сам перезапуск выполняется вручную между этапами.\n",
+  "variantDirectSelect": [
+    {
+      "id": 16,
+      "title": "Проверить PostgreSQL — вариант 2",
+      "completed": true,
+      "priority": "high",
+      "categoryId": 2
+    }
+  ],
+  "deleteAndSequence": {
+    "deletedId": 35,
+    "deletedStatus": 204,
+    "nextId": 36
+  },
+  "realRollback": {
+    "databaseError": "23514",
+    "rowsPreserved": true,
+    "cause": "Временное CHECK-ограничение отклонило INSERT в середине reset"
+  },
+  "reset": {
+    "method": "POST",
+    "path": "/api/debug/reset",
+    "status": 200,
+    "location": null,
+    "body": {
+      "data": {
+        "reset": true,
+        "total": 12
+      }
+    }
+  },
+  "unavailableDatabase": {
+    "method": "GET",
+    "path": "/api/health",
+    "status": 503,
+    "location": null,
+    "body": {
+      "error": {
+        "code": "DATABASE_UNAVAILABLE",
+        "message": "База данных временно недоступна."
+      }
+    }
+  },
+  "browserUi": "Не выполнено: HTTP и PostgreSQL проверены, браузерный UI не выдаётся за проверенный."
+}

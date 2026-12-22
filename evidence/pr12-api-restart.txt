@@ -1,0 +1,12 @@
+API ПР12: http://127.0.0.1:5505/api
+Хранилище: PostgreSQL. Остановка: Ctrl+C.
+
+Получен SIGTERM. Завершение работы...
+
+API process stopped; a new API process was started.
+API ПР12: http://127.0.0.1:5505/api
+Хранилище: PostgreSQL. Остановка: Ctrl+C.
+
+Получен SIGTERM. Завершение работы...
+
+Variant verify HTTP and independent PostgreSQL SELECT: PASS.

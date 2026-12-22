@@ -1,0 +1,20 @@
+$ npm run test:kr4:db
+
+> tip-practice-12@1.0.0 test:kr4:db
+> node --env-file-if-exists=.env --test tests/kr4-database.test.js
+
+.env not found. Continuing without it.
+.env not found. Continuing without it.
+✔ КР4: PostgreSQL сохраняет UPDATE после нового подключения (107.744918ms)
+ℹ БД kr4_pack_pr12_test; task=36; backend 262 → 263; Store и SQL: completed=true.
+ℹ Очищены только свои fixture; исходные строки не изменены.
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 344.347117
+
+Exit code: 0; signal: none

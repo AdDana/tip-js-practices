@@ -1,0 +1,24 @@
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node --test tests/kr4-database.test.js
+✖ КР4: PostgreSQL сохраняет UPDATE после нового подключения (1.386067ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 228.960821
+
+✖ failing tests:
+
+test at tests/kr4-database.test.js:15:1
+✖ КР4: PostgreSQL сохраняет UPDATE после нового подключения (1.386067ms)
+  Error: Для проверки требуется DATABASE_URL; тест БД не пропускается.
+      at requireTestDatabaseConfig (file:///workspace/scratch/8faefbb0c7df/kr4_pack_work/tip-js-practices/practice-12/tools/test-database.mjs:5:32)
+      at TestContext.<anonymous> (file:///workspace/scratch/8faefbb0c7df/kr4_pack_work/tip-js-practices/practice-12/tests/kr4-database.test.js:16:18)
+      at Test.runInAsyncScope (node:internal/test_runner/test:882:14)
+      at Test.run (node:internal/test_runner/test:1432:25)
+      at Test.start (node:internal/test_runner/test:1292:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:358:17)
+
+Exit code: 1; signal: none

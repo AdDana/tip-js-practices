@@ -1,0 +1,54 @@
+{
+  "columns": [
+    {
+      "column_name": "id",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "title",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "completed",
+      "data_type": "boolean",
+      "is_nullable": "NO",
+      "column_default": "false"
+    },
+    {
+      "column_name": "priority",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "category_id",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "column_default": null
+    },
+    {
+      "column_name": "created_at",
+      "data_type": "timestamp with time zone",
+      "is_nullable": "NO",
+      "column_default": "CURRENT_TIMESTAMP"
+    }
+  ],
+  "indexes": [
+    {
+      "indexname": "tasks_category_id_idx",
+      "indexdef": "CREATE INDEX tasks_category_id_idx ON public.tasks USING btree (category_id)"
+    },
+    {
+      "indexname": "tasks_open_high_created_at_id_idx",
+      "indexdef": "CREATE INDEX tasks_open_high_created_at_id_idx ON public.tasks USING btree (created_at, id) WHERE ((completed = false) AND (priority = 'high'::text))"
+    },
+    {
+      "indexname": "tasks_pkey",
+      "indexdef": "CREATE UNIQUE INDEX tasks_pkey ON public.tasks USING btree (id)"
+    }
+  ]
+}

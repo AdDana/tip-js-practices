@@ -1,0 +1,10 @@
+{
+  "practice": "10",
+  "results": [
+    {
+      "command": "npm run test",
+      "exitCode": 0,
+      "log": "implementation-test.log"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+// Листинг 2. Фрагменты реальных файлов ПР8, не отдельная программа.
+// hooks/useTaskData.js — состояния (внутри useTaskData).
+  const [snapshot, setSnapshot] = useState({
+    tasks: [], categories: [], meta: { total: 0 },
+  });
+  const [status, setStatus] = useState('loading');
+  const [error, setError] = useState(null);
+  const [revision, setRevision] = useState(0);
+  const { q, completed, priority, categoryId } = filters;
+
+// hooks/useTaskData.js — эффект загрузки.
+  useEffect(() => {
+    let active = true;
+    const controller = new AbortController();
+    setStatus('loading');
+    setError(null);
+
+    async function load() {
+      try {
+        const result = await api.loadInitialData(
+          { q, completed, priority, categoryId },
+          { signal: controller.signal },
+        );
+        // Даже если сервер проигнорировал отмену, старый ответ не принимаем.
+        if (!active || controller.signal.aborted) return;
+        setSnapshot(result);
+        setStatus('ready');
+      } catch (loadError) {
+        if (!active || controller.signal.aborted || loadError.kind === 'aborted') return;
+        setError(loadError);
+        setStatus('error');
+        // Последний успешный snapshot оставляем на странице.
+      }
+    }
+
+    load();
+    return () => {
+      active = false;
+      controller.abort();
+    };
+  }, [api, q, completed, priority, categoryId, revision]);
+
+// hooks/useTaskData.js — возвращаемое значение.
+  return {
+    snapshot, status, error, mutationError, pending,
+    refresh, saveTask, toggleTask, deleteTask, resetData,
+  };
+
+// App.jsx — использование хука и диагностический вывод.
+  const data = useTaskData({ api, filters });
+  const { tasks, categories, meta } = data.snapshot;
+  const isLoading = data.status === 'loading';
+
+  // Диагностический вывод для задания 2 КР3: открыть /?kr3=1.
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('kr3') === '1') {
+      console.log(isLoading, tasks.length);
+    }
+  }, [isLoading, tasks.length]);

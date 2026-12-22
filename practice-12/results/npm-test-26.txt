@@ -1,0 +1,42 @@
+
+> tip-practice-12@1.0.0 test
+> node --env-file-if-exists=.env --test checks/*.test.js
+
+.env not found. Continuing without it.
+✔ health подтверждает соединение с БД (26.532041ms)
+✔ список, фильтры и категории сохраняют контракт ПР10 (8.054311ms)
+✔ GET по id различает неверный, отсутствующий и существующий id (7.456441ms)
+✔ POST создаёт задачу и возвращает Location (9.986357ms)
+✔ PATCH изменяет только переданные поля, включая false (3.152273ms)
+✔ DELETE возвращает 204 без JSON (3.220585ms)
+✔ валидация отклоняет неверный тип, категорию и неизвестное поле (6.960753ms)
+✔ парсер различает media type, пустое тело и сломанный JSON (4.757013ms)
+✔ неподдерживаемый метод сообщает Allow, OPTIONS использует CORS (4.106704ms)
+✔ debug reset выключен по умолчанию и включается явно (3.470456ms)
+✔ коды PostgreSQL переводятся в безопасные ошибки API (7.214911ms)
+.env not found. Continuing without it.
+✔ полный CRUD сохраняется в PostgreSQL (21.811092ms)
+.env not found. Continuing without it.
+✔ escapeLikePattern сохраняет буквальный смысл специальных символов (0.749996ms)
+✔ список без фильтров не содержит WHERE и всегда упорядочен (0.70511ms)
+✔ все фильтры используют последовательные параметры (0.356791ms)
+✔ один фильтр q начинается с $1 (0.162742ms)
+✔ UPDATE отображает поля в фиксированном порядке и id передаёт последним (0.307538ms)
+✔ UPDATE одного boolean-поля не теряет false (0.18166ms)
+✔ UPDATE отклоняет пустой или неизвестный набор изменений (0.470761ms)
+.env not found. Continuing without it.
+✔ ping и категории выполняют фиксированные запросы (0.970325ms)
+✔ getTask не склеивает id с SQL (0.56383ms)
+✔ getTask возвращает null для отсутствующей строки (0.126689ms)
+✔ createTask использует default completed и RETURNING (0.243212ms)
+✔ updateTask и deleteTask учитывают гонку удаления (0.320177ms)
+✔ reset выполняет транзакцию одним client и освобождает его (0.509739ms)
+✔ reset откатывает ошибку и освобождает client (0.494496ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 228.960888

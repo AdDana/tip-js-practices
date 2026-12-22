@@ -1,0 +1,12 @@
+[
+  {
+    "attempt": 1,
+    "exitCode": 0,
+    "repeatedOnSameTestDatabase": false
+  },
+  {
+    "attempt": 2,
+    "exitCode": 0,
+    "repeatedOnSameTestDatabase": true
+  }
+]

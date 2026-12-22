@@ -1,0 +1,35 @@
+-- KR4. Все невыполненные задачи высокого приоритета по дате создания.
+-- На исходных данных: id 34, 4, 13; категории не ограничиваются.
+SELECT id, title, completed, priority, category_id, created_at
+FROM public.tasks
+WHERE completed = false AND priority = 'high'
+ORDER BY created_at ASC, id ASC;
+
+Actual PostgreSQL rows:
+[
+  {
+    "id": 34,
+    "title": "Провести рефакторинг клиента",
+    "completed": false,
+    "priority": "high",
+    "category_id": 2,
+    "created_at": "2025-01-01T09:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Подготовить модель задач",
+    "completed": false,
+    "priority": "high",
+    "category_id": 2,
+    "created_at": "2025-01-02T09:00:00.000Z"
+  },
+  {
+    "id": 13,
+    "title": "Разобрать Promise",
+    "completed": false,
+    "priority": "high",
+    "category_id": 1,
+    "created_at": "2025-01-03T09:00:00.000Z"
+  }
+]
+Order: 34, 4, 13.

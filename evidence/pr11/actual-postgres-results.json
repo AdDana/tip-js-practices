@@ -1,0 +1,428 @@
+{
+  "environment": {
+    "database": "pr11_test",
+    "role": "kr5_verify",
+    "version": "18.3",
+    "encoding": "UTF8",
+    "russian_case_supported": true
+  },
+  "initial": {
+    "categories": [
+      {
+        "id": 1,
+        "name": "Учёба"
+      },
+      {
+        "id": 2,
+        "name": "Проект"
+      },
+      {
+        "id": 3,
+        "name": "Организация"
+      }
+    ],
+    "tasks": [
+      {
+        "id": 1,
+        "title": "Изучить функции",
+        "completed": true,
+        "priority": "medium",
+        "category_id": 1
+      },
+      {
+        "id": 4,
+        "title": "Подготовить модель задач",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2
+      },
+      {
+        "id": 7,
+        "title": "Проверить методы массивов",
+        "completed": false,
+        "priority": "low",
+        "category_id": 1
+      },
+      {
+        "id": 10,
+        "title": "Оформить README",
+        "completed": true,
+        "priority": "medium",
+        "category_id": 3
+      },
+      {
+        "id": 13,
+        "title": "Разобрать Promise",
+        "completed": false,
+        "priority": "high",
+        "category_id": 1
+      },
+      {
+        "id": 16,
+        "title": "Проверить учебный API",
+        "completed": true,
+        "priority": "high",
+        "category_id": 2
+      },
+      {
+        "id": 19,
+        "title": "Описать контракт запросов",
+        "completed": false,
+        "priority": "medium",
+        "category_id": 3
+      },
+      {
+        "id": 22,
+        "title": "Подготовить демонстрацию",
+        "completed": false,
+        "priority": "low",
+        "category_id": 2
+      },
+      {
+        "id": 25,
+        "title": "Исправить обработку ошибок",
+        "completed": true,
+        "priority": "high",
+        "category_id": 2
+      },
+      {
+        "id": 28,
+        "title": "Добавить фильтры API",
+        "completed": false,
+        "priority": "medium",
+        "category_id": 2
+      },
+      {
+        "id": 31,
+        "title": "Сверить отчёт",
+        "completed": true,
+        "priority": "low",
+        "category_id": 3
+      },
+      {
+        "id": 34,
+        "title": "Провести рефакторинг клиента",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2
+      }
+    ]
+  },
+  "schemaChecks": [
+    {
+      "run": 1,
+      "passed": 41,
+      "labels": [
+        "3 категории",
+        "12 задач",
+        "Исходные id задач",
+        "Категории ПР10",
+        "Два integer identity BY DEFAULT",
+        "Обязательные поля NOT NULL",
+        "Тип boolean",
+        "Первичные ключи",
+        "Индекс начинается с category_id",
+        "Дубликат PK категории",
+        "UNIQUE имени категории",
+        "NULL категории",
+        "Пустая категория",
+        "Пробельная категория",
+        "Пробелы по краям категории",
+        "Длинная категория",
+        "Положительный id категории",
+        "Дубликат PK задачи",
+        "NULL названия",
+        "Пустое название",
+        "Пробельное название",
+        "Пробелы по краям названия",
+        "Длинное название",
+        "Положительный id задачи",
+        "Недопустимый приоритет",
+        "NULL приоритета",
+        "NULL category_id",
+        "Внешний ключ INSERT",
+        "Внешний ключ UPDATE",
+        "Удаление используемой категории запрещено",
+        "NULL completed",
+        "Некорректный UPDATE целиком отклонён",
+        "После ошибки строка не изменилась",
+        "Комбинированный фильтр",
+        "Поиск по кириллице без учёта регистра",
+        "FK имеет ON DELETE RESTRICT",
+        "Sequence категорий синхронизирована",
+        "LEFT JOIN сохраняет пустую категорию",
+        "Sequence задач синхронизирована",
+        "completed по умолчанию false; длина 100 разрешена",
+        "Удалённый id не используется повторно"
+      ]
+    },
+    {
+      "run": 2,
+      "passed": 41,
+      "labels": [
+        "3 категории",
+        "12 задач",
+        "Исходные id задач",
+        "Категории ПР10",
+        "Два integer identity BY DEFAULT",
+        "Обязательные поля NOT NULL",
+        "Тип boolean",
+        "Первичные ключи",
+        "Индекс начинается с category_id",
+        "Дубликат PK категории",
+        "UNIQUE имени категории",
+        "NULL категории",
+        "Пустая категория",
+        "Пробельная категория",
+        "Пробелы по краям категории",
+        "Длинная категория",
+        "Положительный id категории",
+        "Дубликат PK задачи",
+        "NULL названия",
+        "Пустое название",
+        "Пробельное название",
+        "Пробелы по краям названия",
+        "Длинное название",
+        "Положительный id задачи",
+        "Недопустимый приоритет",
+        "NULL приоритета",
+        "NULL category_id",
+        "Внешний ключ INSERT",
+        "Внешний ключ UPDATE",
+        "Удаление используемой категории запрещено",
+        "NULL completed",
+        "Некорректный UPDATE целиком отклонён",
+        "После ошибки строка не изменилась",
+        "Комбинированный фильтр",
+        "Поиск по кириллице без учёта регистра",
+        "FK имеет ON DELETE RESTRICT",
+        "Sequence категорий синхронизирована",
+        "LEFT JOIN сохраняет пустую категорию",
+        "Sequence задач синхронизирована",
+        "completed по умолчанию false; длина 100 разрешена",
+        "Удалённый id не используется повторно"
+      ]
+    }
+  ],
+  "queries": {
+    "Q1": [
+      {
+        "id": 1,
+        "title": "Изучить функции",
+        "completed": true,
+        "priority": "medium",
+        "category_id": 1,
+        "category_name": "Учёба"
+      },
+      {
+        "id": 4,
+        "title": "Подготовить модель задач",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 7,
+        "title": "Проверить методы массивов",
+        "completed": false,
+        "priority": "low",
+        "category_id": 1,
+        "category_name": "Учёба"
+      },
+      {
+        "id": 10,
+        "title": "Оформить README",
+        "completed": true,
+        "priority": "medium",
+        "category_id": 3,
+        "category_name": "Организация"
+      },
+      {
+        "id": 13,
+        "title": "Разобрать Promise",
+        "completed": false,
+        "priority": "high",
+        "category_id": 1,
+        "category_name": "Учёба"
+      },
+      {
+        "id": 16,
+        "title": "Проверить учебный API",
+        "completed": true,
+        "priority": "high",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 19,
+        "title": "Описать контракт запросов",
+        "completed": false,
+        "priority": "medium",
+        "category_id": 3,
+        "category_name": "Организация"
+      },
+      {
+        "id": 22,
+        "title": "Подготовить демонстрацию",
+        "completed": false,
+        "priority": "low",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 25,
+        "title": "Исправить обработку ошибок",
+        "completed": true,
+        "priority": "high",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 28,
+        "title": "Добавить фильтры API",
+        "completed": false,
+        "priority": "medium",
+        "category_id": 2,
+        "category_name": "Проект"
+      },
+      {
+        "id": 31,
+        "title": "Сверить отчёт",
+        "completed": true,
+        "priority": "low",
+        "category_id": 3,
+        "category_name": "Организация"
+      },
+      {
+        "id": 34,
+        "title": "Провести рефакторинг клиента",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2,
+        "category_name": "Проект"
+      }
+    ],
+    "Q2": [
+      {
+        "id": 4,
+        "title": "Подготовить модель задач",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2
+      },
+      {
+        "id": 34,
+        "title": "Провести рефакторинг клиента",
+        "completed": false,
+        "priority": "high",
+        "category_id": 2
+      }
+    ],
+    "Q3": [
+      {
+        "id": 7,
+        "title": "Проверить методы массивов",
+        "completed": false,
+        "priority": "low",
+        "category_id": 1
+      },
+      {
+        "id": 16,
+        "title": "Проверить учебный API",
+        "completed": true,
+        "priority": "high",
+        "category_id": 2
+      }
+    ],
+    "Q4": [
+      {
+        "id": 1,
+        "name": "Учёба",
+        "task_count": "3"
+      },
+      {
+        "id": 2,
+        "name": "Проект",
+        "task_count": "6"
+      },
+      {
+        "id": 3,
+        "name": "Организация",
+        "task_count": "3"
+      }
+    ],
+    "Q5": [
+      {
+        "id": 1,
+        "name": "Учёба",
+        "completed_count": "1",
+        "active_count": "2"
+      },
+      {
+        "id": 2,
+        "name": "Проект",
+        "completed_count": "2",
+        "active_count": "4"
+      },
+      {
+        "id": 3,
+        "name": "Организация",
+        "completed_count": "2",
+        "active_count": "1"
+      }
+    ],
+    "Q6": [
+      {
+        "id": 2,
+        "name": "Проект",
+        "task_count": "6"
+      }
+    ],
+    "Q7": [
+      {
+        "id": 4,
+        "title": "Подготовить модель задач",
+        "completed": false,
+        "priority": "high",
+        "categoryId": 2
+      }
+    ]
+  },
+  "variant2": [
+    {
+      "id": 16,
+      "title": "Проверить учебный API",
+      "completed": true,
+      "priority": "high",
+      "category_id": 2,
+      "category_name": "Проект"
+    },
+    {
+      "id": 25,
+      "title": "Исправить обработку ошибок",
+      "completed": true,
+      "priority": "high",
+      "category_id": 2,
+      "category_name": "Проект"
+    }
+  ],
+  "transactionStates": [
+    false,
+    true,
+    false
+  ],
+  "emptyCategory": {
+    "id": 6,
+    "name": "Временная пустая категория",
+    "task_count": "0",
+    "completed_count": "0",
+    "active_count": "0"
+  },
+  "rebuild": {
+    "database": "pr11_rebuild_test",
+    "sameSchemaFiles": true,
+    "sameRows": true
+  },
+  "reconnectPreservesRows": true
+}
